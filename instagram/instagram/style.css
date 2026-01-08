@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+
+@media (max-width: 750px) {
+    .left {
+        display: none;
+    }
+}
+
+
+html {
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+body {
+    display: flex;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    /* background-image: url(img/bg.jpeg); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.left {
+    height: 100vh;
+    background: white;
+    width: 200px;
+    border-right: 1px solid #0000006e;
+    /* display: inline-flex; */
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.left #logo {
+    width: 185px;
+    padding: 20px;
+}
+
+
+.left ul {
+    list-style-type: none;
+    font-size: 16px;
+    margin: 0px 20px;
+    transform: scale(0.9);
+}
+
+.left ul li {
+    padding: 35px 0px;
+    font-weight: 700;
+    transition: 0.30s ease;
+    cursor: pointer;
+    width: 170px;
+    height: 64px;
+    font-size: 20px;
+    display: flex;
+    /* background: cadetblue; */
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.left ul li .icon {
+    width: 28px;
+    height: 28px;
+    margin: 0px 17px;
+    border-radius: 50%;
+}
+
+.left ul #btn2 {
+
+    margin: 0px;
+    transform: scale(0.7);
+    width: 150px;
+    height: 50px;
+    border-radius: 80px;
+    font-size: 18px;
+    font-weight: 900;
+    /* background-color: rgb(235, 195, 115); */
+    /* background: blanchedalmond; */
+    background: #0c0c0b;
+    /* background: linear-gradient(90deg, rgb(204 13 139) 0%, rgb(153 77 71) 50%, rgb(250 243 14) 100%); */
+    color: rgb(255 255 255);
+    cursor: pointer;
+    transition: 0.20s ease-in;
+}
+
+ .left ul #btn {
+
+    margin: 0px;
+    transform: scale(0.7);
+    width: 150px;
+    height: 50px;
+    border-radius: 80px;
+    font-size: 18px;
+    font-weight: 900;
+    /* background-color: rgb(235, 195, 115); */
+    /* background: blanchedalmond; */
+    background: #ded710;
+    background: linear-gradient(90deg, rgb(204 13 139) 0%, rgb(153 77 71) 50%, rgb(250 243 14) 100%);
+    color: rgb(255 255 255);
+    cursor: pointer;
+    transition: 0.20s ease-in;
+  }
+
+
+.left ul li:hover {
+    text-decoration: underline;
+
+    background: #0a0b0b17;
+    border-radius: 7px;
+}
+
+.stories {
+    display: inline-flex;
+    /* background: aqua; */
+    width: 100vw;
+    height: 100vh;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    overflow-x: hidden;
+    overflow-y: scroll;
+        /* display: none; */
+
+
+
+}
+
+.stories .allstry {
+    display: inline-flex;
+    /* display: none; */
+    /* background: aqua; */
+    /* width: 82vw; */
+    height: 126px;
+    margin: 0;
+    padding: 0;
+    /* align-items: center; */
+    justify-content: space-evenly;
+    flex-direction: row;
+}
+
+
+.stories .story {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    transform: scale(0.9);
+    margin: 0px 8px;
+}
+
+.stories .story img {
+    width: 98px;
+    height: 95px;
+    border-radius: 50%;
+    border: 3px solid #c25353;
+    cursor: pointer;
+    transition: 0.20s ease-in;
+}
+
+.stories .story img:hover {
+    border: 3px solid rgb(104 0 31);
+}
+
+.stories .story p {
+    font-size: 12px;
+    color: #000000d1;
+    padding: 8px;
+}
+
+
+
+.stories .post {
+    width: 100%;
+    /* height: 100%; */
+    display: flex;
+    /* align-items: center; */
+    justify-content: flex-start;
+}
+
+.stories .post .info {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    margin: 0px 25px;
+}
+
+.stories .post .info h3 {
+    font-size: 15px;
+    padding: 0px 10px;
+}
+
+.stories .post .info p {
+    font-size: 10px;
+    color: #00000061;
+}
+
+.stories .post .info img {
+    width: 36px;
+    height: 36px;
+    /* height: 95px; */
+    border-radius: 50%;
+    border: 3px solid #c25353;
+    cursor: pointer;
+}
+
+.stories .p1 {
+    margin: 0px 25px;
+}
+
+.stories .p1 #post {
+    width: 315px;
+    border-radius: 5px;
+}
+
+.stories .likes {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.stories .likes .like {
+    width: 25px;
+    /* margin-right: 10px; */
+}
+
+.stories .likes p {
+    padding: 0px 10px;
+    font-size: 13px;
+}
+
+
+
+.stories .text h4 {
+    font-size: 13px;
+    padding: 5px 0px;
+    color: blue;
+    cursor: pointer;
+    text-decoration: underline;
+}

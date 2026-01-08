@@ -1,0 +1,115 @@
+.profle {
+    width: 100vw;
+    /* display: flex; */
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    /* height: 100vw; */
+    overflow: hidden;
+}
+
+@media (max-width: 450px) {
+    .profle .dp {
+        transform: scale(0.8);
+        justify-content: center;
+    }
+
+    .proinfo {
+        font-size: 15px;
+    }
+}
+
+
+html {
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+
+
+.profle .dp {
+    margin: 15px;
+    display: flex;
+}
+
+.profle .dp img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.profle .dp .proinfo {
+    margin: 0px 20px;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.dp .proinfo .follow h4 {
+    margin: 0px 10px;
+}
+
+
+.proinfo .follow {
+    display: flex;
+}
+
+
+
+.profle .twobtns {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.twobtns button {
+   width: 210px;
+    height: 45px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 30px;
+    margin-right: 9px;
+    cursor: pointer;
+    transition: 0.30s ease-in;
+}
+
+.twobtns button:hover {
+    background-color: #e1e1d9;
+}
+
+
+.profle .highlight {
+    display: flex;
+    align-items: center;
+    /* gap: 20px; */
+    height: 150px;
+}
+
+.highlight .high {
+    text-align: center;
+    font-size: 12px;
+    margin-left: 22px;
+    margin-right: 9px;
+    cursor: pointer;
+}
+
+.high img {
+   width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #00000021;
+    padding: 1px;
+    opacity: 0.9;
+}
+
+.profle .lines {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.lines img {
+    width: 25px;
+    height: 25px;
+}

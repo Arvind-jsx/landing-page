@@ -1,0 +1,130 @@
+.Explore {
+    display: none;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(7, 1fr);
+    gap: 8px;
+    width: 100vw;
+    height: 100vh;
+    padding: 0px 5px;
+    overflow: hidden scroll;
+}
+
+/* search bar row */
+.div1 {
+    grid-column: span 12 / span 12;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+}
+
+.div1 input {
+    height: 45px;
+    padding: 0px 10px;
+    border: none;
+    background: #00000014;
+    border-radius: 10px;
+    width: 80vw;
+}
+
+/* === Common Styles for All Image Divs === */
+.Explore > div {
+    overflow: hidden;
+    height: 165px;
+    transition: all 0.35s ease-in;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.Explore img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.35s ease-in;
+}
+
+/* === Hover Effect === */
+.Explore:hover div {
+    filter: blur(3px);
+    opacity: 0.4;
+}
+
+/* Only hovered image clear + zoom */
+.Explore div:hover {
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+/* === Grid Positioning === */
+.div2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 2;
+}
+.div3 {
+    grid-column: span 4 / span 4;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+.div4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 7;
+    grid-row-start: 2;
+}
+.div6 {
+    grid-column: span 4 / span 4;
+    grid-row: span 2 / span 2;
+    grid-column-start: 9;
+    grid-row-start: 2;
+}
+.div7 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 4;
+}
+.div8 {
+    grid-column: span 3 / span 3;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 4;
+}
+.div9 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 6;
+    grid-row-start: 4;
+}
+.div10 {
+    grid-column: span 5 / span 5;
+    grid-row: span 2 / span 2;
+    grid-column-start: 8;
+    grid-row-start: 4;
+}
+.div11 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 6;
+}
+.div12 {
+    grid-column: span 4 / span 4;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 6;
+}
+.div13 {
+    grid-column: span 4 / span 4;
+    grid-row: span 2 / span 2;
+    grid-column-start: 7;
+    grid-row-start: 6;
+}
+.div14 {
+    height: 165px;
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 11;
+    grid-row-start: 6;
+}

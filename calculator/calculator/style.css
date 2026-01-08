@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(img/calcbg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.main {
+    width: 385px;
+    background: #f0f8ff1a;
+    border-radius: 10px;
+    margin: 0px 10px;
+    backdrop-filter: blur(100px);
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    box-shadow: 1px 1px 17px 3px #d842ed;
+}
+
+input {
+    width: 308px;
+    height: 50px;
+    padding: 0px 10px;
+    font-size: 25px;
+    border: 1px solid #ee77e3;
+    border-radius: 5px;
+    background: transparent;
+    color: white;
+    font-weight: 900;
+}
+
+.btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    height: 44px;
+    width: 70px;
+    background-color: #fca6e6;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 2px 2px 0px 1px #ef90e0;
+    cursor: pointer;
+    font-weight: 900;
+    color: #ffffff;
+    font-size: 20px;
+    text-shadow: 0px 0px 20px rgb(255 255 255 / 50%);
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 2px 2px 20px 1px #f69fe8;
+}

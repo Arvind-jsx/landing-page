@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: uppercase;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1f29, #3a3b52);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  animation: popIn 1s ease;
+}
+
+.img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.score {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 50px;
+}
+
+.score p {
+  margin: 5px;
+  font-size: 1.2rem;
+}
+
+#you, #com {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #00ff99;
+  transition: transform 0.3s ease;
+}
+
+#you:hover, #com:hover {
+  transform: scale(1.2);
+  color: #ffd700;
+}
+
+/* Bottom Message */
+.r h2 {
+  margin-top: 50px;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+  animation: fadeInUp 1.5s ease;
+}
+

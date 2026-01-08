@@ -1,0 +1,104 @@
+.msg {
+    width: 100vw;
+    height: 100vh;
+    /* display: flex;*/
+    display: none;
+    /* padding: 0px 20px; */
+    align-items: flex-start;
+    flex-direction: column;
+   align-items: flex-start;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.msg input {
+    padding: 13px 10px;
+    border: navajowhite;
+    background: #00000014;
+    border-radius: 10px;
+    width: 77vw;
+    margin: 16px 50px;
+}
+
+@media (max-width: 758px) {
+   .msg .msgid {
+      overflow-y: hidden;
+    overflow-x: scroll;
+    width: 100vw;
+   } 
+}
+
+.msg .allstry {
+    display: inline-flex;
+    /* display: none; */
+    /* background: aqua; */
+    /* width: 82vw; */
+    height: 126px;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    /* align-items: center; */
+    justify-content: space-evenly;
+    flex-direction: row;
+}
+
+
+.msg .story {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    transform: scale(0.9);
+    margin: 0px 8px;
+}
+
+.msg .story img {
+    width: 98px;
+    height: 95px;
+    border-radius: 50%;
+    border: 3px solid #c25353;
+    cursor: pointer;
+    transition: 0.20s ease-in;
+}
+
+.msg .story img:hover {
+    border: 3px solid rgb(104 0 31);
+}
+
+.msg .story p {
+    font-size: 12px;
+    color: #000000d1;
+    padding: 8px;
+}
+.msg .ids {
+    display: flex;
+    width: 100vw;
+    /* background: aqua; */
+    flex-direction: column;
+    /* gap: 15px; */
+    margin: 20px 0px;
+}
+
+.msg .ids .id {
+    display: flex;
+    align-items: center;
+    height: 100px;
+    cursor: pointer;
+    transition: 0.20s ease-in;
+}
+
+.msg .ids .id:hover{
+    background: #20202117;
+}
+
+.msg .ids .id img{
+       width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+
+.msg .para p {
+    font-size: 14px;
+    color: #0000004f;
+}

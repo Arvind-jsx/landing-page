@@ -1,0 +1,53 @@
+.scrh {
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.scrh .inp {
+    padding: 10px;
+}
+
+.scrh .inp input {
+    /* width: 900px; */
+    height: 45px;
+    padding: 0px 10px;
+    border: navajowhite;
+    background: #00000014;
+    border-radius: 10px;
+    width: 80vw;
+}
+
+.scrh .ids {
+    display: flex;
+   width: 85vw;
+    /* background: aqua; */
+    flex-direction: column;
+    /* gap: 15px; */
+    margin: 20px 0px;
+}
+
+.scrh .ids .id {
+    display: flex;
+    align-items: center;
+    background: #20202108;
+    height: 104px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.20s ease-in;
+}
+
+.scrh .ids .id:hover{
+    background: #20202117;
+}
+
+.scrh .ids .id img{
+       width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 10px;
+}
